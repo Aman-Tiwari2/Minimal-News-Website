@@ -1,9 +1,32 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  /* config options here */
-  reactStrictMode: true,
   images: {
-    domains: ['www.htbrandstudio.com', 'media.istockphoto.com', "images.unsplash.com", 'images.pexels.com', 'static.theprint.in'], // add domains like 'images.unsplash.com' if you use external URLs
+    remotePatterns: [
+      {
+        protocol: 'https',
+        hostname: 'www.htbrandstudio.com',
+      },
+      {
+        protocol: 'https',
+        hostname: 'media.istockphoto.com',
+      },
+      {
+        protocol: 'https',
+        hostname: 'images.unsplash.com',
+      },
+      {
+        protocol: 'https',
+        hostname: 'images.pexels.com',
+      },
+      {
+        protocol: 'https',
+        hostname: 'static.theprint.in',
+      },
+    ],
+  },
+
+  turbopack: {
+    root: "/Users/amantiwari/Desktop/newswebapp",
   },
 };
 
