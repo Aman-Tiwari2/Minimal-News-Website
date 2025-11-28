@@ -1,0 +1,208 @@
+            
+            || I attached Three images for the demostration purpose ||
+
+1. Desktop Screen View.png
+2. Error Handling View.png
+3. Mobile Screen View.png
+
+
+
+                                                        ========================
+=========================================================== Design Document =================================================
+                                                        ========================
+
+1. Design Document
+
+Wireframe / Layout Sketch (verbally described)
+
+Homepage Structure
+
+----------------------------------------------------------
+| Navbar (logo, categories, search)                      |
+----------------------------------------------------------
+| Hero Section (Top Story – large full-width image)      |
+----------------------------------------------------------
+| Latest News (grid of cards)                            |
+----------------------------------------------------------
+| Entertainment Section (horizontal cards)               |
+----------------------------------------------------------
+| Other Categories Section (list/grid)                   |
+----------------------------------------------------------
+| Footer (links, categories, contact)                    |
+----------------------------------------------------------
+
+
+Article Page Layout
+
+----------------------------------------------------------
+| Navbar                                                  |
+----------------------------------------------------------
+| 2-column layout (on large screens):                     |
+|                                                         |
+|  [ Main Article Content ]    [ Right Sidebar ]          |
+|  (title, image, content)     (shuffled latest news)     |
+----------------------------------------------------------
+
+
+                                                        ========================
+=========================================================== Layout Decisions =================================================
+                                                        ========================
+2. Layout Decisions
+
+Why this layout?
+
+✔ Top stories need maximum attention, so I used a large hero image across the width.
+✔ Latest News cards are shown in a grid because users scan multiple items quickly.
+✔ Sidebar on article page helps users discover more content & increases engagement.
+✔ Three sections (Latest, Entertainment, Other Categories) mimic real news homepages.
+
+Why 3-column layout on article page?
+
+2 columns for content ensures readability.
+
+Right column for sidebar keeps relevant suggestions visible.
+
+The sidebar is sticky, improving user experience while reading.
+
+
+                                                        ==============================
+=========================================================== Data-Fetching Strategy =================================================
+                                                        ==============================
+
+
+3. Data-Fetching Strategy
+
+My project uses Next.js App Router, so I implemented:
+
+--------------- Static Site Generation (SSG) -----------------
+
+Data is stored in JSON files located inside src/data/.
+
+Importing JSON at build time automatically gives SSG.
+
+Dynamic pages (/news/[id]) use:
+
+✔ generateStaticParams()
+
+-----> Pre-generates pages for each article:
+
+export async function generateStaticParams() {
+  return articles.map((a) => ({ id: String(a.id) }));
+}
+
+✔ generateMetadata()
+
+---> Dynamic metadata for SEO:
+
+export async function generateMetadata({ params }) {
+  const { id } = await params;
+  return { title: `Article ${id} | News Website` };
+}
+
+
+Tradeoffs:
+
+SSG is extremely fast and SEO-friendly.
+But JSON content is static until rebuild.
+
+
+
+
+                                                        ==========================
+=========================================================== Components Created =================================================
+                                                        ===========================
+
+
+4. I created 10 Components.
+
+-Component-                                            	            -Purpose-
+  NavBar                    -                             	 Navigation links + Search bar
+  Hero                      -                           	 Large top story section
+  NewsCard                  -                                Card used for listing articles
+  EntertainmentSection      -                                Horizontal slider-style list
+  OtherCategorySection      -                                Additional news categories
+  ImageWithFallback         -                                Replaces broken images with fallback
+  RightSidebar              -                                Shuffled latest news (client-side)
+  Footer                    -                             	 Footer links + categories
+  SideBar / ScrollBar	    -                                mobile menu UI
+
+
+===> Data Model Structure (article object)
+
+Each article is structured like:
+
+{
+  "id": 1,
+  "title": "India Achieves New Milestone",
+  "description": "Short summary…",
+  "image": "url",
+  "content": ["Paragraph1", "Paragraph2", ...]
+}
+
+
+
+                                                        =======================================
+=========================================================== Challenges & How I Solved Them =================================================
+                                                        =======================================
+
+
+
+5. Challenges & How I Solved Them
+Challenge 1 — Dynamic Route Params Error
+
+    Next.js App Router treats params as a Promise in some environments.
+    Error appeared:
+
+    params is a Promise and must be awaited
+
+Fix:
+    Used await params inside generateMetadata and page component.
+
+Challenge 2 — “Invalid Hook Call” Error
+
+    Occurred because I accidentally used use() or useState inside a server-only function.
+
+Fix:
+    Moved hook-based logic into client components using "use client" at the top.
+
+Challenge 3 — Sidebar Thumbnails Not Filling
+
+    Images were not using proper CSS or next/image attributes.
+
+Fix:
+    Used fill + relative parent + object-cover.
+
+Challenge 4 — Sidebar Not Shuffling
+
+    Needed client-side randomization.
+
+Fix:
+    Converted sidebar into client component and used useEffect():
+
+    useEffect(() => {
+    setItems(shuffle(articles));
+    }, [currentId]);
+
+Challenge 5 — Grid Layout Breaking on Small Screens
+
+    Some components were built only for desktop.
+
+Fix:
+    Added Tailwind responsive classes (grid-cols-1 lg:grid-cols-3).
+
+
+                                                        =======================================
+=========================================================== Challenges & How I Solved Them =================================================
+                                                        =======================================
+
+
+
+6. What I Would Improve With More Time
+
+Add a real backend API instead of JSON (with ISR for partial rebuilds).
+
+Add category filters, pagination, and a real search system.
+
+Add loading skeletons with shimmer effects.
+
+Make the design more editorial using better typography and spacing.

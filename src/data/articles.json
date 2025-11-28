@@ -1,0 +1,106 @@
+[
+  {
+    "id": 1,
+    "title": "India Achieves New Milestone in Space Research",
+    "description": "ISRO successfully launches another satellite that will help in climate monitoring and communication improvements.",
+    "image": "https://images.pexels.com/photos/586030/pexels-photo-586030.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "content": [
+      "India's space agency, ISRO, has reached a major milestone with the successful launch of its latest satellite aimed at enhancing climate monitoring and communication capabilities.",
+      "According to officials, the satellite carries advanced sensors that will collect high-resolution climate data, enabling scientists to predict environmental changes more accurately.",
+      "This mission marks an important step toward strengthening India's position in global space research and improving the nation’s disaster preparedness.",
+      "Experts believe this launch will help India develop stronger climate-action strategies and support upcoming space exploration missions.",
+      "ISRO confirmed that the satellite has been placed in its intended orbit and all instruments are functioning normally."
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Sports: India Secures Big Win in Cricket",
+    "description": "India defeats their rival team with outstanding bowling performance and record-breaking batting.",
+    "image": "https://static.theprint.in/wp-content/uploads/2022/11/ANI-20221128053219-e1760759003443.jpg",
+    "content": [
+      "In an electrifying cricket match, India secured a remarkable victory over their rivals with an exceptional all-round performance.",
+      "The game began with India showing strong intent as their openers delivered a solid start, followed by aggressive strokes from the middle order.",
+      "India's bowlers dominated the opposition with tight lines, disciplined pace, and game-changing breakthroughs.",
+      "Cricket analysts described the win as one of the team's most commanding performances in recent months.",
+      "Fans from across the country celebrated the victory, calling it an unforgettable match."
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Technology: AI Startups Growing Fast",
+    "description": "AI-driven startups in India are booming with record funding in the last quarter.",
+    "image": "https://images.pexels.com/photos/1181355/pexels-photo-1181355.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "content": [
+      "AI startups in India are witnessing rapid growth, attracting record-breaking investments from global venture capital firms.",
+      "Industry experts say advancements in machine learning, language processing, and data automation are enabling startups to build world-class solutions.",
+      "Funding increased significantly in the last quarter, with investors showing strong confidence in the Indian tech ecosystem.",
+      "Many companies are focusing on AI-powered healthcare, finance automation, and enterprise workflow optimization.",
+      "The momentum indicates a bright future for India's AI innovation landscape."
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Technology: AI Startups Growing Fast",
+    "description": "AI-driven startups in India are booming with record funding in the last quarter.",
+    "image": "https://images.pexels.com/photos/1181355/pexels-photo-1181355.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "content": [
+      "With every passing year, AI startups in India continue to scale at unprecedented speeds.",
+      "Investors believe India’s engineering talent and growing cloud infrastructure contribute heavily to this growth.",
+      "Across sectors such as fintech, health-tech, and productivity tools, AI-enabled automation is the primary driving force.",
+      "As more organisations adopt digital transformation, demand for AI-based products and services keeps rising.",
+      "Industry leaders predict 2025 will be the strongest year yet for India’s AI startup ecosystem."
+    ]
+  },
+  {
+    "id": 5,
+    "title": "India Achieves New Milestone in Space Research",
+    "description": "ISRO successfully launches another satellite that will help in climate monitoring and communication improvements.",
+    "image": "https://images.pexels.com/photos/586030/pexels-photo-586030.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "content": [
+      "ISRO’s latest satellite mission has set a new benchmark for India's climate research capabilities.",
+      "The satellite is equipped with multiple weather-tracking tools that will support accurate forecasting and long-term climate modeling.",
+      "Scientists expect that the new data will significantly help in environmental conservation and sustainable development planning.",
+      "The successful deployment also boosts India’s aspirations for deeper space exploration.",
+      "More missions in this series are expected to launch next year."
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Sports: India Secures Big Win in Cricket",
+    "description": "India defeats their rival team with outstanding bowling performance and record-breaking batting.",
+    "image": "https://static.theprint.in/wp-content/uploads/2022/11/ANI-20221128053219-e1760759003443.jpg",
+    "content": [
+      "India's cricket team delivered a powerful performance with strategic gameplay and high energy on the field.",
+      "The batting line-up showcased skill and confidence while defending a competitive total.",
+      "The bowling unit took early wickets, putting pressure on the rival team.",
+      "Fans filled the stadium with chants and celebrations as India inched closer to victory.",
+      "Analysts praised the team’s discipline and teamwork, calling it a strong finish to the series."
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Technology: AI Startups Growing Fast",
+    "description": "AI-driven startups in India are booming with record funding in the last quarter.",
+    "image": "https://images.pexels.com/photos/1181355/pexels-photo-1181355.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "content": [
+      "India's AI startup ecosystem is becoming one of the fastest-growing segments in technology.",
+      "The government’s push for AI research and digital transformation is also helping companies expand their solutions.",
+      "From predictive analytics to smart automation tools, startups are redefining what businesses can achieve with AI.",
+      "Global investors see India as a major AI innovation hub and continue pumping capital into tech ventures.",
+      "The overall outlook remains highly positive for AI-driven initiatives."
+    ]
+  },
+  {
+    "id": 8,
+    "title": "India Achieves New Milestone in Space Research",
+    "description": "ISRO successfully launches another satellite that will help in climate monitoring and communication improvements.",
+    "image": "https://images.pexels.com/photos/586030/pexels-photo-586030.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "content": [
+      "India's recent space launch reflects the nation’s growing technological expertise.",
+      "The satellite’s advanced imaging capabilities will assist in both scientific and national applications.",
+      "Researchers believe this mission could lead to major advancements in environmental science.",
+      "ISRO continues to push boundaries by developing more efficient and powerful satellite systems.",
+      "This launch is expected to be followed by multiple scientific missions in the coming months."
+    ]
+  }
+]

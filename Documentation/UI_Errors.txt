@@ -1,0 +1,44 @@
+                                       ========================================================
+======================================== Test cases / Example data scenarios & error handling ============================================
+                                       ========================================================
+
+1. What happens if an article doesn’t have an image?
+
+    Scenario: Some articles may not include an image field or the image URL may be broken.
+
+    Expected UI behaviour
+        Show an inline visual fallback (SVG or placeholder image) in place of the hero/thumbnail.
+        For thumbnails, keep aspect ratio and use a neutral background color so layout doesn't jump.
+        For large hero images show a full-width grey placeholder with a message or icon.
+
+
+2. What if the API / data source returns no articles?
+
+    Scenario: The remote API returns an empty array or the JSON file is empty / unavailable.
+
+    Expected UI behaviour
+        Show a friendly “No news available” card in place of lists/grids.
+        Provide actions: Retry button (for API), or a link back to Home.
+        Keep page structure intact so user can still access categories/footer.
+
+
+3. How would the layout adjust with long titles?
+
+    Scenario: Headlines much longer than usual could overflow cards or wrap excessively.
+
+    Expected UI behaviour
+        Titles should clamp to 1–3 lines depending on component (hero 3 lines, card 2 lines).
+        Use line-clamp or CSS ellipsis on small card titles to preserve card height.
+        For hero / article page, allow full title to show (no clamp) but ensure it wraps and the layout remains readable.
+
+
+4. Handle error states (network, server, unexpected)
+
+    Goal: Fail gracefully and inform the user, with an option to retry.
+
+    States to handle
+        loading — while data is fetched
+        success — render articles
+        empty — no articles returned
+        error — network/server error
+        Fetch pattern (App Router server → client fallback example)

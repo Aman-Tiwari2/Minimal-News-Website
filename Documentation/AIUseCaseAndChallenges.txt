@@ -1,0 +1,146 @@
+                                                         ===========================
+=========================================================== Component Boilerplate  ================================================
+                                                         ===========================
+
+1. Initial structure for Hero, NewsCard, NavBar, Footer, EntertainmentSection, OtherCategorySection.
+2. Draft layout for the article page.
+3. Generating fallback image logic.
+4. Basic Tailwind utility classes.
+
+
+
+✔ Styling Suggestions
+
+1. Grid layouts (grid grid-cols-1 lg:grid-cols-3)
+2. Responsive breakpoints
+3. Card designs and text hierarchy
+4. Ideas for spacing, margins, paddings
+
+
+✔ Data Fetching Logic (App Router)
+
+1. Using: generateMetadata, generateStaticParams
+2. SSG techniques with local JSON
+3. Understanding how params behave in App Router.
+
+✔ Documentation Writing
+
+1. Summaries, explanation writing, and structuring the design document.
+
+
+                                                ===========================================
+================================================ AI Suggestions Were Wrong or Suboptimal  ================================================
+                                                ===========================================
+
+
+
+Mistake 1 — Using React.use(params) inside generateMetadata
+
+    const { id } = use(params); (AI suggested)
+
+    const { id } = await params; (Correct way)
+
+Mistake 2 — Mixing Server Components & Hooks
+
+    AI sometimes used useState or useEffect inside files that were supposed to be server components
+
+    "use client"; --> RightSidebar and ImageWithFallback.
+
+Mistake 3 — Image Not Filling Sidebar Thumbnail
+
+    <Image width={160} height={112} />  -> (AI suggested)
+    <Image fill style={{ objectFit: "cover" }} />  -> (Correct way)
+
+Mistake 4 — Article Content Not Mapped Properly.
+
+    <p>{article.content}</p>  -> (AI suggested)
+    {article.content.map((para, i) => <p key={i}>{para}</p>)} -> (Correct way)
+
+
+
+
+                                                ================================================
+================================================ I Verified & Corrected AI-Generated Snippets  ================================================
+                                                ================================================
+
+
+3. How I Verified & Corrected AI-Generated Snippets
+
+    I used these techniques to validate code:
+
+✔ Ran the project after every change
+
+This helped catch:
+    Hook errors
+    Server/client component mismatches
+    Image loading issues
+    Layout breaking on small screens
+
+✔ Checked console warnings
+
+Especially for:
+    Missing keys in loops
+    Image domain errors
+    React hook violations
+
+✔ Compared code with official Next.js documentation
+
+I checked:
+    App Router dynamic routes
+    Metadata API
+    Static Params
+    next/image rules
+
+✔ Manual testing of all routes
+    Visited /news/1, /news/2, etc.
+    Ensured sidebar shuffled properly each navigation.
+    Checked that hero, cards, sections rendered correctly.
+
+
+
+
+                                                ===============================
+================================================ Custom Modifications I Made  ================================================
+                                                ===============================
+
+
+
+
+
+
+4. Custom Modifications I Made Beyond AI Suggestions
+
+    AI gave base components, but I customized them heavily.
+
+✔ Improved UI / UX
+
+    Added responsive grids (lg:grid-cols-3)
+    Added sticky sidebar (sticky top-24)
+    Improved spacing and card density
+    Clean text hierarchy with Tailwind
+
+✔ Built a better shuffling algorithm
+
+Enhanced sidebar to reshuffle on every navigation:
+    useEffect(() => setItems(shuffle(pool)), [currentId]);
+
+✔ Added fallback image rendering
+    For better production behavior on broken URLs.
+
+✔ Cleaned data structure
+    Organized JSON datasets into:
+        articles.json
+        entertainment.json
+        otherarticles.json
+
+✔ Added error handling & 404 page
+    Using: notFound();  
+
+✔ Fixed route layout
+    Made 2-column article layout + right sidebar look professional and stable.
+
+
+
+
+
+

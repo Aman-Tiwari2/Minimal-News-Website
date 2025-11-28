@@ -1,0 +1,32 @@
+[
+  {
+    "id": "o1",
+    "title": "Business: New Startups Are Expanding Fast",
+    "description": "Several startups reported strong quarter-over-quarter growth thanks to new funding rounds.",
+    "image": "https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=1200"
+  },
+  {
+    "id": "o2",
+    "title": "Health: New Research on Nutrition",
+    "description": "A recent study highlights the benefits of a balanced diet combined with regular exercise.",
+    "image": "https://images.pexels.com/photos/8498118/pexels-photo-8498118.jpeg"
+  },
+  {
+    "id": "o3",
+    "title": "Travel: Top Destinations for 2025",
+    "description": "Experts reveal the best places to visit next year for nature lovers and urban explorers alike.",
+    "image": "https://images.pexels.com/photos/1271619/pexels-photo-1271619.jpeg"
+  },
+  {
+    "id": "o4",
+    "title": "Culture: Festival Season Returns",
+    "description": "Cities are preparing for a lively festival season with music, food and performances.",
+    "image": "https://images.pexels.com/photos/210647/pexels-photo-210647.jpeg?auto=compress&cs=tinysrgb&w=1200"
+  },
+  {
+    "id": "o5",
+    "title": "Science: Breakthroughs in Renewable Energy",
+    "description": "Researchers unveiled promising results from an affordable solar-cell prototype.",
+    "image": "https://images.pexels.com/photos/256381/pexels-photo-256381.jpeg?auto=compress&cs=tinysrgb&w=1200"
+  }
+]
